@@ -1,0 +1,6 @@
+{
+  "name": "aistar",
+  "description": "A premium AI consulting/platform landing page featuring a dark, futuristic aesthetic with dot-matrix hand visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
